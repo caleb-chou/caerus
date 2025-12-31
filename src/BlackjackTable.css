@@ -75,10 +75,6 @@
     justify-content: center;
 }
 
-.card-wrapper {
-    /* Cards naturally sized by PlayingCard component */
-}
-
 .hand-bet {
     margin-top: 0.5rem;
 }
@@ -142,6 +138,9 @@
     /* Reduced gap */
     justify-items: center;
     align-items: center;
+}
+
+.card-container {
 }
 
 .chip-wrapper {
@@ -222,10 +221,6 @@
   /* Scale down chips in bet area */
   .bet-chip-grid .poker-chip {
     transform: scale(0.65);
-  }
-  
-  .bet-stacked-chip {
-    /* Positioning handled inline */
   }
   
   .bet-chip-count {
